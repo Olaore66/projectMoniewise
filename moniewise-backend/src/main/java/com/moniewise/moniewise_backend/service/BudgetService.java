@@ -193,16 +193,6 @@ public class BudgetService {
         );
     }
 
-//        // 1. Validate T&C acceptance
-//        String acceptedVersion = (String) user.getProfileData().get("accepted_tnc_version");
-//        if (!LATEST_TNC_VERSION.equals(acceptedVersion)) {
-//            throw new TncAcceptanceRequiredException(
-//                    "Accept the latest Terms & Conditions to create a budget",
-//                    LATEST_TNC_CONTENT,
-//                    LATEST_TNC_VERSION
-//            );
-//        }
-        
     budget.setAllocatedAmount(allocationSum);
     budget.setEnvelopes(envelopes);
 
